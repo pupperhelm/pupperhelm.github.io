@@ -1,6 +1,6 @@
 # Mahjong Helper Hong Kong Rules
 
-Offline Android companion for physical Hong Kong Mahjong. Learn tiles and rules, check hands, and understand faan. Preparing for Google Play: US$2.99 / CA$3.99, one-time purchase. No ads.
+Offline Android companion for physical Hong Kong Mahjong. Learn tiles and rules, check hands, and understand faan. Free on Google Play, with ads from Google AdMob.
 
 App page: https://pupperhelm.github.io/mahjong-helper-hong-kong/
 Privacy: https://pupperhelm.github.io/mahjong-helper-hong-kong/privacy_notice.html

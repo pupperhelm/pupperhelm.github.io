@@ -1,6 +1,17 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4042REDT00"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-4042REDT00', {
+        allow_google_signals: false,
+        allow_ad_personalization_signals: false
+      });
+    </script>
     <meta name="google-site-verification" content="E4wvw80qb-rjNyHAlbZ61EDjbNsbKuQt4n2tRVIQIg0" />
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -46,7 +57,7 @@
 
       <main class="page">
         <section class="featured-game" aria-label="Featured game">
-          <a class="featured-game-link" href="https://play.google.com/store/apps/details?id=com.pupperhelm.rabbitpoop">
+          <a class="featured-game-link" href="https://play.google.com/store/apps/details?id=com.pupperhelm.rabbitpoop" onclick="gtag('event', 'rabbit_poop_play_store_click', {send_to: 'G-4042REDT00'})">
             <div class="featured-game-copy">
               <p class="featured-game-kicker">Cozy idle farming game</p>
               <h2>Rabbit Poop: Idle Bunny Farm</h2>

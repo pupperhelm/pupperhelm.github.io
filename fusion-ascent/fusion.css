@@ -1,0 +1,41 @@
+.fusion-site {
+  --surface: #161e30;
+  --text: #f8f0df;
+  --muted: #b4becd;
+  --line: rgba(218,191,128,.23);
+  --primary: #e5b65d;
+  --primary-deep: #b47e30;
+  min-height: 100vh;
+  color: var(--text);
+  background: radial-gradient(ellipse at 65% 0%, #26324a 0%, #121827 42%, #0d111b 100%);
+}
+.fusion-site .eyebrow { color: #edc47a; }
+.fusion-site .topbar { flex-wrap: wrap; }
+.fusion-hero { overflow: hidden; border: 1px solid var(--line); border-radius: 26px; background: #161e30; box-shadow: 0 20px 55px #0005; }
+.fusion-banner { display: block; width: 100%; height: auto; }
+.fusion-intro { display: flex; align-items: flex-start; gap: 26px; padding: clamp(20px,4vw,40px); }
+.fusion-icon { width: 94px; height: 94px; border-radius: 20px; flex: none; }
+.fusion-intro h1 { margin: 0; font: 800 clamp(2rem,4.4vw,3.5rem)/1.06 Outfit,sans-serif; letter-spacing: -.035em; }
+.fusion-intro .lead { color: var(--muted); margin: 14px 0 22px; }
+.fusion-site .fusion-cta { background: #eac16f; color: #191623; border-color: #eac16f; }
+.fusion-site .fusion-cta:hover { background: #ffda93; }
+.fusion-site .button-secondary { background: #26334b; color: #f8f0df; border-color: var(--line); }
+.fusion-gallery { margin: clamp(32px,5vw,62px) 0; scroll-margin-top: 16px; }
+.fusion-gallery h2,.fusion-end h2 { font: 700 clamp(1.7rem,3vw,2.55rem)/1.12 Outfit,sans-serif; margin: 0 0 14px; }
+.shot-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px; }
+.shot { background: #161e30; border: 1px solid var(--line); border-radius: 16px; margin: 0; overflow: hidden; }
+.shot a { display: block; }
+.shot img { width: 100%; height: auto; display: block; aspect-ratio: 16/9; }
+.shot figcaption { padding: 16px 20px 20px; }
+.shot h3 { font: 700 1.3rem/1.2 Outfit,sans-serif; margin: 0 0 5px; }
+.shot p,.fusion-end p { color: var(--muted); margin: 0; }
+.fusion-end { padding: clamp(20px,4vw,38px); border: 1px solid var(--line); border-radius: 20px; background: #161e30; }
+.fusion-end .button-row { margin-top: 20px; }
+.fusion-site :focus-visible { outline: 3px solid #edc47a; outline-offset: 3px; }
+@media(max-width: 640px) {
+  .fusion-intro { gap: 14px; flex-wrap: wrap; }
+  .fusion-icon { width: 64px; height: 64px; }
+  .fusion-site .button-row { display: grid; grid-template-columns: minmax(0,1fr); }
+  .fusion-site .button-row .button { text-align: center; justify-content: center; }
+  .shot-grid { grid-template-columns: minmax(0,1fr); gap: 16px; }
+}

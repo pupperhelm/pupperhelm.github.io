@@ -6,7 +6,7 @@
     <title>Fusion Ascent | Pupperhelm Studio</title>
     <meta
       name="description"
-      content="Fusion Ascent is a fantasy card battler: fuse cards, climb three acts and topple bosses."
+      content="Fuse cards in combat, master three distinct heroes and challenge three acts of bosses. Pre-register for Fusion Ascent on Google Play."
     >
     <link rel="canonical" href="https://pupperhelm.github.io/fusion-ascent/">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,65 +16,91 @@
       rel="stylesheet"
     >
     <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="fusion.css">
+    <link rel="icon" href="media/icon.png" type="image/png">
+    <meta property="og:title" content="Fusion Ascent | Fuse cards. Forge your ascent.">
+    <meta property="og:description" content="A roguelike deckbuilder where you fuse cards mid-battle.">
+    <meta property="og:image" content="https://pupperhelm.github.io/fusion-ascent/media/feature.png">
+    <meta property="og:url" content="https://pupperhelm.github.io/fusion-ascent/">
+    <meta property="og:type" content="website">
   </head>
   <body>
-    <div class="site-shell">
+    <div class="site-shell fusion-site">
       <header class="topbar">
         <a class="brand" href="/">Pupperhelm Studio</a>
         <nav class="topnav" aria-label="Primary">
-          <a href="/fusion-ascent/privacy_notice.html">Privacy</a>
+          <a href="#gameplay">Gameplay</a>
+          <a href="https://www.youtube.com/@Pupperhelm">YouTube</a>
+          <a href="privacy_notice.html">Privacy</a>
         </nav>
       </header>
-
       <main class="page">
-        <section class="hero">
-          <p class="eyebrow">Fusion Ascent</p>
-          <h1>Fuse cards. Climb three acts. Topple the bosses.</h1>
-          <p class="lead">
-            Fusion Ascent is a fantasy card battler. Pick a hero, fuse cards into stronger ones,
-            and fight your way up through three acts.
-          </p>
-          <div class="chip-row">
-            <span class="chip">Card battler</span>
-            <span class="chip">Roguelike</span>
-            <span class="chip chip-accent">Coming soon</span>
-            <span class="chip chip-muted">Android</span>
-          </div>
-          <div class="button-row">
-            <a class="button button-secondary" href="/fusion-ascent/privacy_notice.html">Privacy notice</a>
-            <a class="button button-secondary" href="mailto:pupperhelm@gmail.com?subject=Fusion%20Ascent">Contact</a>
+        <section class="fusion-hero" aria-labelledby="fusion-title">
+          <img class="fusion-banner" src="media/feature.png" width="1024" height="500" alt="Fusion Ascent key art: three adventurers and glowing cards" fetchpriority="high">
+          <div class="fusion-intro">
+            <img class="fusion-icon" src="media/icon.png" width="512" height="512" alt="">
+            <div>
+              <p class="eyebrow">Roguelike deckbuilder · Coming to Android</p>
+              <h1 id="fusion-title">Fuse cards. Forge your ascent.</h1>
+              <p class="lead">Transform your hand in the middle of a fight. Choose your hero, build powerful combinations, and climb three acts of tactical battles.</p>
+              <div class="button-row">
+                <a class="button fusion-cta" href="https://play.google.com/store/apps/details?id=com.pupperhelm.fusionascent">Pre-register on Google Play <span aria-hidden="true">↗</span></a>
+                <a class="button button-secondary" href="https://www.youtube.com/@Pupperhelm">Watch PupperHelm on YouTube <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
           </div>
         </section>
-
-        <section class="panel">
-          <div class="detail-grid">
-            <div class="stack">
-              <article class="card-inset">
-                <h2>Inside the game</h2>
-                <ul class="legal-list">
-                  <li>three heroes to play: Fern, Caelid and Seyren</li>
-                  <li>fuse cards together to build stronger ones mid-run</li>
-                  <li>three acts of battles, events and bosses</li>
-                  <li>no account needed</li>
-                </ul>
-              </article>
-            </div>
-
-            <aside class="stack">
-              <article class="card-inset">
-                <h3>Public links</h3>
-                <ul class="legal-list">
-                  <li><a href="/fusion-ascent/privacy_notice.html">Privacy notice</a></li>
-                  <li><a href="mailto:pupperhelm@gmail.com?subject=Fusion%20Ascent">Email contact</a></li>
-                </ul>
-              </article>
-            </aside>
+        <section class="fusion-gallery" id="gameplay" aria-labelledby="gameplay-title">
+          <div class="section-head">
+            <p class="eyebrow">Inside the game</p>
+            <h2 id="gameplay-title">Every run is a new combination.</h2>
+          </div>
+          <div class="shot-grid">
+          <figure class="shot">
+            <a href="media/01_fuse_cards.jpg" aria-label="View full-size screenshot: Fuse cards mid-battle"><img src="media/01_fuse_cards.jpg" width="1280" height="720" alt="Fuse cards mid-battle — Fusion Ascent gameplay" loading="lazy" decoding="async"></a>
+            <figcaption><h3>Fuse cards mid-battle</h3><p>Combine cards during combat to discover new attacks and skills.</p></figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="media/02_tactical_combat.jpg" aria-label="View full-size screenshot: Make every turn count"><img src="media/02_tactical_combat.jpg" width="1920" height="1080" alt="Make every turn count — Fusion Ascent gameplay" loading="lazy" decoding="async"></a>
+            <figcaption><h3>Make every turn count</h3><p>Plan attacks and defenses around your enemies’ intentions.</p></figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="media/03_discover_new_cards.jpg" aria-label="View full-size screenshot: Discover new combinations"><img src="media/03_discover_new_cards.jpg" width="1920" height="1080" alt="Discover new combinations — Fusion Ascent gameplay" loading="lazy" decoding="async"></a>
+            <figcaption><h3>Discover new combinations</h3><p>Find new ways to transform your hand as you climb.</p></figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="media/04_master_fire.jpg" aria-label="View full-size screenshot: Master distinct heroes"><img src="media/04_master_fire.jpg" width="1920" height="1080" alt="Master distinct heroes — Fusion Ascent gameplay" loading="lazy" decoding="async"></a>
+            <figcaption><h3>Master distinct heroes</h3><p>Build around each hero’s unique resources and abilities.</p></figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="media/05_face_bosses.jpg" aria-label="View full-size screenshot: Challenge powerful bosses"><img src="media/05_face_bosses.jpg" width="1920" height="1080" alt="Challenge powerful bosses — Fusion Ascent gameplay" loading="lazy" decoding="async"></a>
+            <figcaption><h3>Challenge powerful bosses</h3><p>Face escalating encounters across three acts.</p></figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="media/06_choose_hero.jpg" aria-label="View full-size screenshot: Choose your hero"><img src="media/06_choose_hero.jpg" width="1920" height="1080" alt="Choose your hero — Fusion Ascent gameplay" loading="lazy" decoding="async"></a>
+            <figcaption><h3>Choose your hero</h3><p>Fern, Caelid and Seyren each play differently.</p></figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="media/07_choose_route.jpg" aria-label="View full-size screenshot: Choose your own route"><img src="media/07_choose_route.jpg" width="1280" height="720" alt="Choose your own route — Fusion Ascent gameplay" loading="lazy" decoding="async"></a>
+            <figcaption><h3>Choose your own route</h3><p>Choose between battles, events and opportunities to strengthen your deck.</p></figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="media/08_grow_your_base.jpg" aria-label="View full-size screenshot: Grow between runs"><img src="media/08_grow_your_base.jpg" width="1920" height="1080" alt="Grow between runs — Fusion Ascent gameplay" loading="lazy" decoding="async"></a>
+            <figcaption><h3>Grow between runs</h3><p>Build your collection and prepare for another ascent.</p></figcaption>
+          </figure>
+          </div>
+        </section>
+        <section class="fusion-end">
+          <h2>Ready for the ascent?</h2>
+          <p>Pre-register on Google Play and follow PupperHelm for development updates.</p>
+          <div class="button-row">
+            <a class="button fusion-cta" href="https://play.google.com/store/apps/details?id=com.pupperhelm.fusionascent">Pre-register on Google Play</a>
+            <a class="button button-secondary" href="https://www.youtube.com/@Pupperhelm">YouTube</a>
           </div>
         </section>
       </main>
-
       <footer class="footer">
-        <p><a href="/">Back to studio</a></p>
+        <p><a href="/">Back to studio</a> · <a href="privacy_notice.html">Privacy notice</a> · <a href="mailto:pupperhelm@gmail.com?subject=Fusion%20Ascent">Contact</a></p>
       </footer>
     </div>
   </body>

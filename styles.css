@@ -156,6 +156,22 @@ a {
   image-rendering: pixelated;
 }
 
+.featured-game-insurance {
+  background: #3b2113;
+}
+
+.featured-game-insurance .featured-game-description {
+  color: #f0e2cc;
+}
+
+.featured-game-insurance .featured-game-cta {
+  color: #3b2113;
+}
+
+.featured-game-insurance .featured-game-art {
+  image-rendering: auto;
+}
+
 @media (max-width: 760px) {
   .featured-game-link {
     grid-template-columns: 1fr;

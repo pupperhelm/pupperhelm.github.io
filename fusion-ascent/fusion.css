@@ -39,3 +39,10 @@
   .fusion-site .button-row .button { text-align: center; justify-content: center; }
   .shot-grid { grid-template-columns: minmax(0,1fr); gap: 16px; }
 }
+
+.fusion-trailer { margin: clamp(32px,5vw,62px) 0; scroll-margin-top: 16px; }
+.fusion-trailer h2 { font: 700 clamp(1.7rem,3vw,2.55rem)/1.12 Outfit,sans-serif; margin: 0 0 14px; }
+.trailer-player { width: 100%; aspect-ratio: 16/9; overflow: hidden; border-radius: 16px; border: 1px solid var(--line); background: #0d111b; }
+.trailer-player iframe { display: block; width: 100%; height: 100%; border: 0; }
+.trailer-link { margin: 12px 0 0; text-align: right; }
+.trailer-link a { color: #edc47a; }

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fusion scene sample</title>
+<meta name="claude:search" content="Playable art and animation sample for a fantasy card battler. Drag one card onto another to fuse them into Briar Ballista, which grows out of the ground and fires at a giant moth in a moonlit forest. Includes slow motion, a scrubber, shake and glow sliders, and a switch to compare with the current game.">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a1b22;--panel:#14303a;--line:#35606a;--ink:#f6f0df;--soft:#b4cac8;--gold:#f0c26a;--go:#1f7a5a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+h1{font:700 30px/1.05 Alegreya,Georgia,serif;margin:0}
+p{margin:0;max-width:68ch}
+button,input{font:inherit;color:inherit}
+button{min-height:44px;padding:8px 16px;border:1.5px solid var(--line);border-radius:22px;background:var(--panel);cursor:pointer}
+button:hover{border-color:var(--gold)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+[aria-pressed=true]{border-color:var(--gold);background:#3a4a35}
+#play{background:var(--go);border-color:#62c9a0;font-weight:700;min-width:124px}
+.wrap{max-width:min(1400px,calc((100dvh - 190px)*1.7778));min-width:min(100%,560px);margin:auto}
+#stage{position:relative;aspect-ratio:16/9;overflow:hidden;background:#06141a;touch-action:none;user-select:none;-webkit-user-select:none}
+#stage canvas,#before{position:absolute;display:block;inset:0;width:100%;height:100%}
+#before[hidden]{display:none}
+#wait{position:absolute;inset:0;display:grid;place-items:center;color:var(--soft)}
+#close{display:none;position:absolute;right:12px;top:12px;z-index:3}
+.pad{padding:12px 16px 32px}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+#track{position:relative;margin:2px 0 12px}
+#beats{display:flex;gap:2px;height:30px;border-radius:5px;overflow:hidden}
+#beats span{background:#1c3f4a;font-size:14px;line-height:30px;text-align:center;white-space:nowrap;overflow:hidden}
+#beats .b{background:#7a5c22}
+#seek{position:absolute;inset:-7px 0;width:100%;height:44px;margin:0;opacity:0;cursor:ew-resize}
+#head{position:absolute;top:-5px;height:40px;width:3px;margin-left:-1px;background:#fff;border-radius:2px;pointer-events:none}
+#seek:focus-visible~#head{outline:3px solid var(--gold)}
+.sets{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:4px 32px;margin:12px 0 18px}
+label{display:grid;grid-template-columns:4em 1fr 3.4em;align-items:center;gap:8px;min-height:44px}
+input[type=range]{width:100%;accent-color:var(--gold)}
+output{text-align:right;color:var(--soft)}
+.soft{color:var(--soft);margin-top:8px}
+#err{display:none;padding:12px 16px;background:#6b2525}
+body.big{overflow:hidden}
+body.big #stage{position:fixed;z-index:9;left:50%;top:50%;width:min(100vw,177.78vh);transform:translate(-50%,-50%);box-shadow:0 0 0 100vmax #000}
+body.big #close{display:block}
+@media(orientation:portrait){body.big #stage{width:min(100dvh,177.78vw);transform:translate(-50%,-50%) rotate(90deg)}}
+@media(max-width:520px){#beats span{font-size:0}.wrap{max-width:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div id="stage" aria-label="Battle scene. Drag Briar Jab onto Rootguard to fuse them.">
+    <canvas id="gl"></canvas><canvas id="hud"></canvas>
+    <img id="before" alt="The same fight in the current game" hidden>
+    <div id="wait">Loading the glade</div>
+    <button id="close">Exit full screen</button>
+  </div>
+  <div id="err" role="alert">This browser can't run WebGL 2, which the scene needs. Try a current Chrome, Edge, Firefox or Safari.</div>
+  <div class="pad">
+    <div id="track"><div id="beats"></div><input id="seek" type="range" min="0" max="1" step="0.001" value="0" aria-label="Position in the move"><div id="head"></div></div>
+    <div class="row">
+      <button id="play">Play fusion</button>
+      <button id="reset">Reset hand</button>
+      <button id="slow" aria-pressed="false">Slow motion</button>
+      <button id="snd" aria-pressed="true">Sound</button>
+      <button id="calm" aria-pressed="false">Reduced flash</button>
+      <button id="old" aria-pressed="false">Compare current game</button>
+      <button id="full">Full screen</button>
+    </div>
+    <div class="sets">
+      <label for="shake">Shake<input id="shake" type="range" min="0" max="200" step="10" value="100"><output id="shake-o">100%</output></label>
+      <label for="glow">Glow<input id="glow" type="range" min="0" max="200" step="10" value="100"><output id="glow-o">100%</output></label>
+    </div>
+    <h1>Briar Jab + Rootguard = Briar Ballista</h1>
+    <p class="soft">Contains bright flashes. Fern, the moths and the five starting card pictures are the existing art, cut from the store images, then relit and animated. The glade, the ballista, its card picture, the card frames, the interface and the effects are new.</p>
+  </div>
+</div>
+<script src="art.js"></script>
+<script src="scene.js"></script>
+</body>
+</html>

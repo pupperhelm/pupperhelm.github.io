@@ -2,8 +2,8 @@
 
 > Compare income and net worth with Canadians your age, province and household.
 
-- App page: https://pupperhelm.github.io/wealth-checker/
-- Privacy policy: https://pupperhelm.github.io/wealth-checker/privacy_notice.html
+- App page: https://pupperhelm.com/wealth-checker/
+- Privacy policy: https://pupperhelm.com/wealth-checker/privacy_notice.html
 - Web tool: https://rrsprefundcalculator.com/wealth-checker
 
 ## Source material

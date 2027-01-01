@@ -2,6 +2,6 @@
 
 Offline Android companion for physical Hong Kong Mahjong. Learn tiles and rules, check hands, and understand faan. Free on Google Play, with ads from Google AdMob.
 
-App page: https://pupperhelm.github.io/mahjong-helper-hong-kong/
-Privacy: https://pupperhelm.github.io/mahjong-helper-hong-kong/privacy_notice.html
+App page: https://pupperhelm.com/mahjong-helper-hong-kong/
+Privacy: https://pupperhelm.com/mahjong-helper-hong-kong/privacy_notice.html
 Support: pupperhelm@gmail.com

@@ -718,3 +718,6 @@ a {
     align-items: stretch;
   }
 }
+
+/* Long policy URLs and contact addresses must wrap on phone screens. */
+.legal-card { overflow-wrap: anywhere; }

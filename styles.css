@@ -721,3 +721,23 @@ a {
 
 /* Long policy URLs and contact addresses must wrap on phone screens. */
 .legal-card { overflow-wrap: anywhere; }
+
+/* Official studio emblem, kept legible at mobile widths. */
+.topbar .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+.brand-mark {
+  display: block;
+  width: 52px;
+  height: 52px;
+  flex: 0 0 52px;
+  object-fit: contain;
+}
+@media (max-width: 640px) {
+  .topbar .brand { gap: 6px; font-size: .95rem; }
+  .brand-mark { width: 42px; height: 42px; flex-basis: 42px; }
+  .topbar .topnav { gap: 10px; font-size: .9rem; justify-content: flex-end; }
+}

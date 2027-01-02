@@ -20,7 +20,7 @@
     if (host === "play.google.com" && url.pathname === "/store/apps/details") {
       const app = url.searchParams.get("id");
       if (!app || !/^[a-zA-Z0-9_.]+$/.test(app)) return;
-      window.gtag("event", gameEvents[app] || "google_play_click", { ...params, app_id: app });
+      window.gtag("event", gameEvents[app] || "play_store_click", { ...params, app_id: app });
     } else if (url.protocol === "mailto:") {
       // Do not transmit recipient, mail subject or body.
       window.gtag("event", "support_click", params);

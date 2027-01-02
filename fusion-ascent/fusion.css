@@ -23,6 +23,7 @@
 .fusion-gallery { margin: clamp(32px,5vw,62px) 0; scroll-margin-top: 16px; }
 .fusion-gallery h2,.fusion-end h2 { font: 700 clamp(1.7rem,3vw,2.55rem)/1.12 Outfit,sans-serif; margin: 0 0 14px; }
 .shot-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px; }
+.shot:first-child { grid-column: 1 / -1; }
 .shot { background: #161e30; border: 1px solid var(--line); border-radius: 16px; margin: 0; overflow: hidden; }
 .shot a { display: block; }
 .shot img { width: 100%; height: auto; display: block; aspect-ratio: 16/9; }

@@ -207,6 +207,7 @@ a {
   height: auto;
   max-height: max(280px, calc(100vh - 300px));
   object-fit: cover;
+  object-position: 50% 15%;
 }
 
 .flagship-body {

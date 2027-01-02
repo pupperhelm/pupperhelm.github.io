@@ -218,6 +218,7 @@ a {
   padding: 24px 32px 30px;
 }
 
+.flagship h1,
 .flagship h2 {
   margin: 0;
   font: 800 clamp(2.5rem, 5vw, 4rem)/1.02 "Outfit", sans-serif;
@@ -689,5 +690,31 @@ a {
 
   .button {
     width: 100%;
+  }
+}
+
+/* Homepage contact section */
+.studio-contact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+.studio-contact h2 {
+  font: 700 clamp(1.45rem, 3vw, 2.1rem)/1.1 "Outfit", sans-serif;
+  margin: 0;
+}
+.studio-contact p:not(.eyebrow) {
+  color: var(--muted);
+  max-width: 58ch;
+  margin: 12px 0 0;
+}
+.studio-contact .button {
+  flex: none;
+}
+@media (max-width: 640px) {
+  .studio-contact {
+    flex-direction: column;
+    align-items: stretch;
   }
 }

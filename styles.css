@@ -192,6 +192,123 @@ a {
   }
 }
 
+.flagship {
+  margin-bottom: 24px;
+  border-radius: var(--radius-xl);
+  background: #161e30;
+  color: #f8f0df;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.flagship-art {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: max(280px, calc(100vh - 300px));
+  object-fit: cover;
+}
+
+.flagship-body {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 24px 32px 30px;
+}
+
+.flagship h2 {
+  margin: 0;
+  font: 800 clamp(2.5rem, 5vw, 4rem)/1.02 "Outfit", sans-serif;
+  letter-spacing: -0.035em;
+}
+
+.flagship-description {
+  margin: 8px 0 0;
+  color: #c5cede;
+  max-width: 46ch;
+}
+
+.flagship-actions {
+  display: grid;
+  gap: 12px;
+  flex: none;
+}
+
+.flagship .flagship-cta {
+  min-height: 60px;
+  padding: 0 24px;
+  background: #eac16f;
+  color: #191623;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.flagship .flagship-cta:hover {
+  background: #ffda93;
+}
+
+.flagship .flagship-secondary {
+  border-color: rgba(218, 191, 128, 0.4);
+  background: transparent;
+  color: #f8f0df;
+}
+
+.flagship a:focus-visible {
+  outline: 3px solid #edc47a;
+  outline-offset: 3px;
+}
+
+.featured-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.featured-row .featured-game-link {
+  height: 100%;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  gap: 12px;
+  padding: 16px;
+}
+
+.featured-row .featured-game-art {
+  grid-row: 1;
+  aspect-ratio: 1024 / 500;
+}
+
+.featured-row .featured-game-copy {
+  padding: 4px 6px 6px;
+}
+
+.featured-row h2 {
+  font-size: 1.6rem;
+  line-height: 1.1;
+}
+
+.featured-row .featured-game-description {
+  margin: 10px 0 16px;
+  font-size: 0.95rem;
+}
+
+.featured-row .featured-game-cta {
+  min-height: 44px;
+  padding: 8px 18px;
+}
+
+@media (max-width: 760px) {
+  .flagship-body {
+    display: grid;
+    gap: 18px;
+    padding: 18px 18px 22px;
+  }
+
+  .featured-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 .hero,
 .panel,
 .app-card,
